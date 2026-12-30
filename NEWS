@@ -1,3 +1,6 @@
+Changes in version 1.4.2 (2026-12-30)
++ Fixed the installation warning about replacing the import of median
+
 Changes in version 1.3.7 (2026-11-20)
 + getBimodality: the coefficient uses excess kurtosis, as documented in Shade et al. 2014
 
